@@ -39,7 +39,7 @@ Repository = "https://github.com/mareuter/helios"
 [project.optional-dependencies]
 dev = [
     "helios[lint,test]",
-    "tox==4.67.17"
+    "tox==4.71.1"
 ]
 test = [
     "coverage[toml]==7.17.3",
