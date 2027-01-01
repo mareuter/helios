@@ -42,7 +42,7 @@ dev = [
     "tox==4.67.17"
 ]
 test = [
-    "coverage[toml]==7.17.3",
+    "coverage[toml]==7.18.1",
     "httpx==0.29.0",
     "pytest==9.1.1"
 ]
